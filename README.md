@@ -1,5 +1,25 @@
 # Chords
 
+A Rust exploration of musical pitch, tuning and temperament as distinct mathematical abstractions.
+
+**Maturity: Exploration.** The implemented public API currently concerns pitches; the broader music theory API below is a design proposal.
+
+## Implemented today
+
+- `AbsolutePitch` and `TemperedPitch<T, M>` with conversions between pitch values and frequencies.
+- Separate tuning and temperament traits, including standard tuning, 12-tone equal temperament and Pythagorean temperament.
+- Unit tests for pitch conversions.
+
+```rust
+use chords::{TemperedPitch, StandardTuning, EDO12};
+let a4 = TemperedPitch::<StandardTuning, EDO12>::new(69.0);
+assert!((a4.to_frequency() - 440.0).abs() < 0.01);
+```
+
+Run `cargo test` with a Rust toolchain supporting edition 2024. Notes, intervals, chord degrees and scale degrees below are not presented as an implemented public API.
+
+Related earlier explorations: [Chords (Python)](https://github.com/rcalsaverini/chords), [Euterpian](https://github.com/rcalsaverini/euterpian).
+
 ## Aspirational API
 
 We want to distinguish between the following concepts often confused in music theory implementations:
