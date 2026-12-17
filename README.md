@@ -100,3 +100,7 @@ cargo doc --open
 The unit tests cover reference tuning, equal-temperament conversions and Pythagorean ratio examples. The examples above follow the current source signatures but were not executed as part of this documentation revision.
 
 Related earlier explorations: [Chords (Python)](https://github.com/rcalsaverini/chords), [Euterpian](https://github.com/rcalsaverini/euterpian).
+
+## License
+
+The original source code and project documentation are licensed under the [Apache License 2.0](LICENSE). Third-party material, if any, retains its own terms.
